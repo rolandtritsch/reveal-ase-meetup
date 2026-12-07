@@ -201,3 +201,24 @@ Venue: Phorest Software, Dublin
 | (Un)Scientific Path to (Dark) Software Factories | Greg      | [[https://tedn.life/reveal-ase-meetup/009-010-dark-factories-slides.pdf][Slides]] | [[https://youtu.be/6VCkXUR2GOE][Video]] |       |
 | AOC Solver Wrapup                                | Roland    | [[https://tedn.life/reveal-scala3-meetup/001-020-ai-slides.html][Slides]] | [[https://youtu.be/dCjCDJFQsAM][Video]] | [[https://tedn.life/2026/10/17/aoc-2025-dark-factories-for-the-win/][Blog]]  |
 | Wrap-up                                          | Roland    | [[https://tedn.life/reveal-ase-meetup/009-090-wrapup-slides.pdf][Slides]] | [[https://youtu.be/VcSqj2ChwIg][Video]] |       |
+
+#+LATEX: \newpage
+* 19-Nov-2026
+
+** Dark Factories and Dark DevOps
+
+Venue: ServiceNow, Dublin
+
+** Presentations
+
+#+ATTR_LATEX: :align p{14cm}llll
+| Title                     | Presenter | Slides | Video | Notes |
+|---------------------------+-----------+--------+-------+-------|
+| <60>                      | <15>      | <10>   | <10>  | <10>  |
+|---------------------------+-----------+--------+-------+-------|
+| Kickoff                   | Sasha     | [[https://tedn.life/reveal-ase-meetup/010-000-kickoff.html][Slides]] | [[https://youtu.be/qcx0coNYOoM][Video]] |       |
+| Welcome                   | Stephen   |        | [[https://youtu.be/TPIl50_brY8][Video]] |       |
+| Dark DevOps Demo          | Roland    |        | [[https://youtu.be/ZP9D7dSTypY][Video]] |       |
+| Performance Analyser Demo | Aktar     | [[https://tedn.life/reveal-ase-meetup/010-010-performance.pdf][Slides]] | [[https://youtu.be/Wc2IwqsfgAE][Video]] |   |
+| Toastmaster Shout-out     | Aktar     |        | [[https://youtu.be/6_AP0iRSmag][Video]] |   |
+| Wrapup                    | Roland    |        | [[https://youtu.be/hoS74SwrbBs][Video]] |       |
