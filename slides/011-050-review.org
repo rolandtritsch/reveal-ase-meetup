@@ -1,0 +1,33 @@
+#+TITLE: Review 2026/Preview 2027
+#+SUBTITLE: ASE Meetup - Jan 2027
+#+DATE: 21-Jan-2027
+#+AUTHOR: Roland Tritsch
+#+EMAIL: roland@tritsch.email
+#+REVEAL_VERSION: 4
+#+REVEAL_THEME: beige
+#+OPTIONS: reveal_width:1280 reveal_height:720 reveal_slide_number:c/t
+#+REVEAL_MARGIN: 0.06
+#+REVEAL_TITLE_SLIDE: <h1 class=title>%t</h1><h3 class=title>%s</h3><h3 class=date>%d</h3><h4 class=email>%e</h4><p class=date style="font-size: 0.5em">Version - {{{time(%Y-%m-%d_%H:%M:%S)}}}</p>
+#+REVEAL_HEAD_PREAMBLE: <style>.no-title h2 { display: none; }</style>
+#+OPTIONS: title:nil author:nil email:nil date:nil timestamp:nil
+#+OPTIONS: toc:nil num:nil
+
+* Sources
+
+- https://www.linkedin.com/pulse/zartis-ai-review-december-edition-2026-zartis-au4ue/
+- https://www.stateof.ai/
+- https://www.youtube.com/watch?v=2esNdX4-djY
+
+* 2026 - Highlights
+
+- ???
+
+* 2027 - Predictions
+
+- ???
+
+* Exec Summary
+
+- 2025 - The AI-enabled Software Engineer
+- 2026 - The AI-enabled Software Engineering Org (Dark Software Factories)
+- 2027 - The AI-enabled Company/Start-Up (CEO, COO, CIO, CPO, CTO, CFO, CRO, CMO, ...)
